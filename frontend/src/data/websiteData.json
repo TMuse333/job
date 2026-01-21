@@ -1,41 +1,62 @@
 {
-  "templateName": "blank",
-  "websiteName": "My Website",
-  "status": "draft",
-  "currentVersionNumber": 0,
-  "colorTheme": {
-    "primary": "#3B82F6",
-    "text": "#FFFFFF",
-    "background": "#000000",
-    "bgLayout": {
-      "type": "solid"
-    }
-  },
-  "seoMetadata": {},
+  "templateName": "job",
+  "projectName": "job",
+  "projectSlug": "job",
   "pages": {
     "index": {
-      "id": "index",
-      "name": "Home",
-      "path": "/",
-      "components": []
+      "slug": "index",
+      "components": [
+        {
+          "id": "auroraImageHero-0",
+          "type": "auroraImageHero",
+          "order": 0,
+          "componentCategory": "hero",
+          "props": {}
+        },
+        {
+          "id": "imageTextBox-1",
+          "type": "imageTextBox",
+          "order": 1,
+          "componentCategory": "imageText",
+          "props": {}
+        },
+        {
+          "id": "textAndList-2",
+          "type": "textAndList",
+          "order": 2,
+          "componentCategory": "textComponent",
+          "props": {}
+        },
+        {
+          "id": "imageTextPoints-3",
+          "type": "imageTextPoints",
+          "order": 3,
+          "componentCategory": "imageText",
+          "props": {}
+        },
+        {
+          "id": "testimonials3-4",
+          "type": "testimonials3",
+          "order": 4,
+          "componentCategory": "testimonial",
+          "props": {}
+        },
+        {
+          "id": "contactCloser-5",
+          "type": "contactCloser",
+          "order": 5,
+          "componentCategory": "misc",
+          "props": {}
+        }
+      ]
     }
   },
-  "deployment": {
-    "githubOwner": "",
-    "githubRepo": "",
-    "vercelProjectId": "",
-    "vercelProductionUrl": "",
-    "lastDeploymentStatus": "pending",
-    "customDomain": null,
-    "totalDeployments": 0,
-    "successfulDeployments": 0,
-    "failedDeployments": 0,
-    "lastDeploymentId": null,
-    "lastCommitSha": null,
-    "lastBuildTime": null
-  },
   "formData": {},
-  "ownerId": "",
-  "createdAt": "2024-01-01T00:00:00.000Z",
-  "updatedAt": "2024-01-01T00:00:00.000Z"
+  "theme": {
+    "name": "Ocean",
+    "primary": "#0ea5e9",
+    "secondary": "#0284c7",
+    "bg": "#0f172a",
+    "text": "#ffffff"
+  }
 }
